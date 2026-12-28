@@ -1,0 +1,28 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"id": "techknowlegist.pseudos-basement",
+	"name": "Pseudo's Basement",
+	"version": "v1.0.0",
+	"developer": "TechKnowlegist",
+	"description": "King Pseudo moves into the basement and stirs up drama between GD's shopkeepers.",
+	"resources": {
+		"sprites": ["resources/*.png"]
+	},
+	"settings": {
+		"show-hints": {
+			"type": "bool",
+			"name": "Show hints",
+			"description": "Show a little note telling you where to go next in the story.",
+			"default": true
+		},
+		"restart-story": {
+			"type": "bool",
+			"name": "Restart the story",
+			"description": "Turn this on, then open any shop or the basement to start the story over. It turns itself back off.",
+			"default": false
+		}
+	}
+}
